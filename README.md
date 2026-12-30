@@ -7,6 +7,9 @@
 
 I designed, built and operate the delivery platform that makes TasteOS one continuously integrated, continuously deployed and continuously monitored system, following the MLOps Level 2 pattern (CI/CD pipeline automation).
 
+<img width="1041" height="517" alt="image" src="https://github.com/user-attachments/assets/b1d21ce1-ea07-4c11-b248-ef5e6d0295df" />
+
+
 | Capability | What was delivered |
 |---|---|
 | Cloud infrastructure | Single AWS EC2 node (Sydney, 2 vCPU / 8 GB, Elastic IP), IAM instance profile, scoped security group, S3-backed DVC remote |
