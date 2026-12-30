@@ -23,7 +23,7 @@ I designed, built and operate the delivery platform that makes TasteOS one conti
 | Quality gates | 4 decision-path tests for the retrain loop; I reviewed and merged teammates' PRs after secret and infrastructure checks |
 | Demo operations | 8 one-click GitHub Actions operations for the live demo |
 
-## MLOps Level 2: where each stage stands
+## MLOps Capability: where each stage stands
 
 | Stage (Google diagram) | Status | Owner |
 |---|---|---|
@@ -203,19 +203,7 @@ I put the API key on the server by typing it into a hidden prompt, and set `MODI
 | Rewrites fell back to rules | Gemini model retired | model changed |
 | Rollback invisible in app | model loaded only at startup | `restart_api` action |
 
-## 11. DevSecOps: what has been implemented
-
-Have: secrets outside the repo, key-only SSH, least-privilege IAM and S3 access, pinned images, required PR checks, lint on every PR, no key or `.env` found in any PR I reviewed. 
 
 ## 12. Architecture and deployment type
 
 Containerised multi-service 3-tier system: web (nginx), a single FastAPI backend (a modular monolith, not microservices), and data and platform services. Deployment is a recreate (in-place) release with about 25 s of API downtime, not canary, rolling or blue/green; one server cannot run two versions behind a load balancer. At scale we would move to ECS or Kubernetes with rolling or canary releases.
-
-## 13. Numbers to remember
-
-7 containers | 2 required checks | 9 Grafana panels | 4 alert rules | 8 demo actions | deploy about 30 s | smoke test 20 retries | PSI 0.0714 stable, thresholds 0.10 and 0.25 | train 25 s, evaluate 30+ min | candidate 0.009257 vs champion 0.009301 | Gemini about 1,900 tokens and USD 0.0004 per rewrite | EC2 about USD 0.10 per hour.
-
-
-## 15. After the demo (stop all cost)
-
-Close the MLflow port rule, terminate the instance, **release the Elastic IP**, then delete the S3 bucket and the two IAM users.
