@@ -1,4 +1,4 @@
-# Role E: Platform and MLOps Engineering
+# Role : Platform and MLOps Engineering
 
 **Anusha Randhawa** | Role E - Platform & MLOps Engineer | TasteOS | updated 11 Dec 2026
 
